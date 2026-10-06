@@ -9,7 +9,7 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 - <span class="italic-10pt">Uncertainty Estimation</span>
 - <span class="italic-10pt">Multi-View 3D Reconstruction</span>
 - <span class="italic-10pt">Active Vision</span>
-- <span class="italic-10pt">Robotic perception</span>
+- <span class="italic-10pt">Robotic Perception</span>
 - <span class="italic-10pt">Semantic Mapping</span>
 - <span class="italic-10pt">Machine Learning</span>
 
@@ -32,11 +32,17 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 
 ### ☕Professional Services
 
-- **Conference Reviewer**: ICRA (2026), CVPR (2024,2025,2026), ECCV (2024,2026)
+- **Conference Reviewer**: ICLR (2027), AAAI (2027), BMVC(2026), ICRA (2026), CVPR (2024,2025,2026), ECCV (2024,2026)
 - **Workshop Facilitator**: WiML Un-Workshop at ICML 2021
 
 ---
 ### 🚀Selected Projects
+
+- **VCURF: Virtual Camera-based Uncertainty of Radiance Fields**  
+<span class="italic-10pt">Liyan Chen, Nathaniel Burgdorfer, Philippos Mordohai</span>
+<img src="images/projects/VCURF.jpg?raw=true" width="480"/>  
+[[Paper](https://arxiv.org/abs/2610.04076)]|[Code(Coming Soon)]
+
 
 - **Understanding while Exploring: Semantics-driven Active Mapping (NeurIPS 2025)**  
 <span class="italic-10pt">Liyan Chen, Huangying Zhan, Yi Xu, Hairong Yin, Philippos Mordohai</span>
