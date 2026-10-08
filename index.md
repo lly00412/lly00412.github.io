@@ -40,7 +40,7 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 
 - **ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration**  
 <span class="italic-10pt">Liyan Chen, Hairong Yin, Huangying Zhan, Yi Xu, Raymond A. Yeh, Philippos Mordohai</span>
-<img src="images/projects/ActiveLang.png?raw=true" width="480"/>  
+<img src="images/projects/ActiveLang.gif?raw=true" width="480"/>  
 [[Paper](https://arxiv.org/abs/2610.09518)]|[Code(Coming Soon)]
 
 
