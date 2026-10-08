@@ -38,6 +38,12 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 ---
 ### 🚀Selected Projects
 
+- **ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration**  
+<span class="italic-10pt">Liyan Chen, Hairong Yin, Huangying Zhan, Yi Xu, Raymond A. Yeh, Philippos Mordohai</span>
+<img src="images/projects/ActiveLang.png?raw=true" width="480"/>  
+[[Paper](https://arxiv.org/abs/2610.09518)]|[Code(Coming Soon)]
+
+
 - **VCURF: Virtual Camera-based Uncertainty of Radiance Fields**  
 <span class="italic-10pt">Liyan Chen, Nathaniel Burgdorfer, Philippos Mordohai</span>
 <img src="images/projects/VCURF.jpg?raw=true" width="480"/>  
