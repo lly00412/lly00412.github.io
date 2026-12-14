@@ -38,6 +38,12 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 ---
 ### 🚀Selected Projects
 
+- **UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**  
+<span class="italic-10pt">Harish N Sathishchandra, Liyan Chen, Philippos Mordohai</span>
+<img src="images/projects/UDH.jpg?raw=true" width="480"/>  
+[[Paper](https://arxiv.org/abs/2612.15805)]|[[Project Page](https://harish-428.github.io/udh_project_page/)]|[Code(Coming Soon)]
+
+
 - **ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration**  
 <span class="italic-10pt">Liyan Chen, Hairong Yin, Huangying Zhan, Yi Xu, Raymond A. Yeh, Philippos Mordohai</span>
 <img src="images/projects/ActiveLang.gif?raw=true" width="480"/>  
