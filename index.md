@@ -19,6 +19,7 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 ---
 
 ### 🔔News
+🌟Dec 2026 - One paper was accepted to ICLR 2027.
 🌟Sep 2025 - One paper was accepted to Neurips 2025.  
 🌟Apr 2025 - Passed my dissertation proposal defense.    
 🌟Mar 2025 - One paper was accepted to CVPR2025.  
@@ -44,7 +45,7 @@ I am a CS Ph.D student from [Stevens Institute of Technology](https://www.steven
 [[Paper](https://arxiv.org/abs/2612.15805)]|[[Project Page](https://harish-428.github.io/udh_project_page/)]|[Code(Coming Soon)]
 
 
-- **ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration**  
+- **ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration (ICLR 2027)**  
 <span class="italic-10pt">Liyan Chen, Hairong Yin, Huangying Zhan, Yi Xu, Raymond A. Yeh, Philippos Mordohai</span>
 <img src="images/projects/ActiveLang.gif?raw=true" width="480"/>  
 [[Paper](https://arxiv.org/abs/2610.09518)]|[Code(Coming Soon)]
